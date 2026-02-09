@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA LUXURIES — Cleanliness with Character</title>
+
+  <style>
+    :root {
+      --black: #0b0b0f;
+      --gold: #d4af37;
+      --soft-gold: #f5e6a8;
+      --card-bg: rgba(255,255,255,0.05);
+      --glow: 0 0 20px rgba(212,175,55,0.5);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top, #1a1a2e, var(--black));
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(212,175,55,0.15), rgba(99,102,241,0.15));
+      animation: pulse 6s infinite alternate;
+      z-index: 0;
+    }
+
+    @keyframes pulse {
+      from { opacity: 0.4; }
+      to { opacity: 0.9; }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+    }
+
+    .brand {
+      font-size: clamp(3rem, 7vw, 5rem);
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-shadow: var(--glow);
+    }
+
+    .tagline {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: var(--soft-gold);
+    }
+
+    .headline {
+      margin-top: 40px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+    }
+
+    .subtext {
+      margin: 20px auto 40px;
+      max-width: 650px;
+      line-height: 1.6;
+      color: #d1d5db;
+    }
+
+    .cta {
+      padding: 14px 36px;
+      font-size: 1rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: linear-gradient(135deg, var(--gold), #ffd700);
+      color: #000;
+      font-weight: 700;
+      box-shadow: var(--glow);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .cta:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 0 35px rgba(212,175,55,0.9);
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 40px;
+    }
+
+    p {
+      color: #d1d5db;
+    }
+
+    /* ---------- CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 30px;
+      border: 1px solid rgba(255,255,255,0.08);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--glow);
+    }
+
+    .card h3 {
+      color: var(--soft-gold);
+      margin-top: 0;
+    }
+
+    /* ---------- FEATURES ---------- */
+    .features li {
+      list-style: none;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #000;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 10px 0;
+      color: #9ca3af;
+    }
+
+    .socials span {
+      margin: 0 10px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .qr {
+      margin-top: 20px;
+      width: 120px;
+      height: 120px;
+      border: 2px dashed var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 0.8rem;
+    }
+
+    /* ---------- MOBILE ---------- */
+    @media (max-width: 600px) {
+      .headline { font-size: 1.8rem; }
+      section { padding: 60px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="brand">AURA LUXURIES</div>
+      <div class="tagline">Cleanliness with Character</div>
+
+      <div class="headline">The Revolution in Your Pocket</div>
+      <p class="subtext">
+        Pocket-sized hygiene sheets inspired by the anime worlds you love.
+        Travel light. Stay fresh. Look iconic.
+      </p>
+
+      <button class="cta">Shop Now</button>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section>
+    <h2>About Aura Luxuries</h2>
+    <p style="max-width:800px; margin:auto; text-align:center;">
+      Aura Luxuries blends high-end skincare with the vibrant world of anime to create
+      pocket-sized hygiene essentials that are stylish, eco-friendly, and ultra-convenient.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section>
+    <h2>Products</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Customized Soap Paper</h3>
+        <p>Instant suds for clean hands anywhere. Lightweight, powerful, and stylish.</p>
+      </div>
+      <div class="card">
+        <h3>Anime Face Wash Paper</h3>
+        <p>Gentle foaming sheets designed specifically for your face and skin.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANIME COLLECTION -->
+  <section>
+    <h2>Anime Collection</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Demon Slayer</h3>
+        <p>Breath of Freshness</p>
+      </div>
+      <div class="card">
+        <h3>My Hero Academia</h3>
+        <p>Plus Ultra Clean</p>
+      </div>
+      <div class="card">
+        <h3>Spy × Family</h3>
+        <p>Elegance & Secrecy</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section>
+    <h2>Why Aura Luxuries</h2>
+    <ul class="features" style="max-width:700px; margin:auto;">
+      <li>100% Biodegradable</li>
+      <li>Pocket-Sized & Travel Friendly</li>
+      <li>Dissolves Instantly</li>
+      <li>Premium Skin-Friendly Ingredients</li>
+      <li>No leaks • No mess • No hassle</li>
+    </ul>
+  </section>
+
+  <!-- CUSTOM ORDERS -->
+  <section>
+    <h2>Custom Orders</h2>
+    <p style="max-width:700px; margin:auto; text-align:center;">
+      Want a specific character theme? We create customized designs just for you.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>“Your skin’s main character moment”</p>
+    <div class="socials">
+      <span>📸</span>
+      <span>🐦</span>
+      <span>▶️</span>
+    </div>
+    <p>contact@auraluxuries.com</p>
+    <div class="qr">QR Code</div>
+  </footer>
+
+</body>
+</html>
